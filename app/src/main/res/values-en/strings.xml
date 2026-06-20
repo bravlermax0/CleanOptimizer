@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">CleanOptimizer</string>
+    
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_cleaner">Cleaner</string>
+    <string name="tab_autopilot">Autopilot</string>
+    <string name="tab_reports">Reports</string>
+
+    <!-- General / Common -->
+    <string name="btn_boost">Boost RAM</string>
+    <string name="btn_scan">Scan Storage</string>
+    <string name="btn_clean_now">Clean Selected</string>
+    <string name="label_free">Free</string>
+    <string name="label_used">Used</string>
+    <string name="label_total">Total</string>
+
+    <!-- Dashboard -->
+    <string name="title_optimization">System Optimization</string>
+    <string name="subtitle_optimize_desc">Instant RAM boost &amp; clean background apps</string>
+    <string name="card_ram_title">RAM (Memory)</string>
+    <string name="card_storage_title">Storage Space</string>
+    <string name="card_battery_title">Energy &amp; Power Saving</string>
+    <string name="card_battery_ok">Minimal usage (Battery Saver Active)</string>
+    <string name="card_privacy_title">100% Privacy Guard</string>
+    <string name="card_privacy_ok">Local processing. Data never leaves your device.</string>
+    
+    <!-- Clean Categories -->
+    <string name="cat_cache">App Cache &amp; System Logs</string>
+    <string name="cat_cache_desc">Temporary files, app thumbnails, old system logs and crash reports.</string>
+    <string name="cat_duplicates">Duplicate Photos</string>
+    <string name="cat_duplicates_desc">Identical images and screenshot copies in your gallery folder.</string>
+    <string name="cat_residual">Residual Junk</string>
+    <string name="cat_residual_desc">Leftover folders from deleted apps, empty directories, and obsolete APKs.</string>
+
+    <!-- Scanning & Results -->
+    <string name="status_ready">Ready for thorough scan</string>
+    <string name="status_scanning">Deep directory scan in progress...</string>
+    <string name="status_cleaning">Removing selected items safely...</string>
+    <string name="scan_found">Junk found for removal:</string>
+    <string name="toast_boosted">RAM successfully optimized! Freed %s MB.</string>
+    <string name="toast_cleaned">Cleaning complete! Space freed: +%s MB.</string>
+    <string name="empty_items_to_clean">No junk files found. Storage is in perfect condition!</string>
+
+    <!-- Autopilot / BG Mode -->
+    <string name="title_autopilot">Background Autopilot</string>
+    <string name="desc_autopilot">Automatic background optimization and junk cleanup without user interaction.</string>
+    <string name="toggle_auto_clean">Automatic background cleaning</string>
+    <string name="toggle_low_battery">Ultra battery preservation</string>
+    <string name="toggle_low_battery_desc">Adapts background scan rate dynamically based on battery level.</string>
+    <string name="label_interval">Optimization Interval</string>
+    <string name="interval_1h">Every hour</string>
+    <string name="interval_6h">Every 6 hours</string>
+    <string name="interval_12h">Every 12 hours</string>
+    <string name="interval_24h">Daily (Once a day)</string>
+    <string name="btn_save_settings">Save Current Settings</string>
+    <string name="toast_settings_saved">Autopilot settings updated successfully!</string>
+
+    <!-- Reports / History -->
+    <string name="title_reports">System Activity Reports</string>
+    <string name="desc_reports">History of optimization and storage cleanup tasks completed.</string>
+    <string name="empty_reports">Log history is empty. Attempt your first cleanup!</string>
+    <string name="report_item_title">Cleanup session at %s</string>
+    <string name="report_freed_storage">Storage cleared: %s MB</string>
+    <string name="report_freed_ram">RAM boosted: %s MB</string>
+    <string name="report_battery_saved">Battery preserved: %s%%</string>
+    <string name="report_type_manual">Manual Cleanup</string>
+    <string name="report_type_auto">Autopilot (Background)</string>
+    <string name="btn_clear_history">Clear Clean Logs History</string>
+</resources>

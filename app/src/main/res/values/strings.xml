@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">CleanOptimizer</string>
+    
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">Панель</string>
+    <string name="tab_cleaner">Очистка</string>
+    <string name="tab_autopilot">Автопилот</string>
+    <string name="tab_reports">Отчеты</string>
+
+    <!-- General / Common -->
+    <string name="btn_boost">Ускорить</string>
+    <string name="btn_scan">Сканировать</string>
+    <string name="btn_clean_now">Очистить выбранное</string>
+    <string name="label_free">Свободно</string>
+    <string name="label_used">Занято</string>
+    <string name="label_total">Всего</string>
+
+    <!-- Dashboard -->
+    <string name="title_optimization">Оптимизация Системы</string>
+    <string name="subtitle_optimize_desc">Быстрое освобождение оперативной памяти и закрытие фоновых процессов</string>
+    <string name="card_ram_title">Оперативная память (RAM)</string>
+    <string name="card_storage_title">Постоянная память (Storage)</string>
+    <string name="card_battery_title">Энергопотребление</string>
+    <string name="card_battery_ok">Минимальное потребление (Энергосбережение Активно)</string>
+    <string name="card_privacy_title">Конфиденциальность 100%</string>
+    <string name="card_privacy_ok">Локальная обработка. Данные не передаются на сервер.</string>
+    
+    <!-- Clean Categories -->
+    <string name="cat_cache">Кэш приложений и логи</string>
+    <string name="cat_cache_desc">Временные файлы, эскизы, старые системные логи и временные отчеты.</string>
+    <string name="cat_duplicates">Дубликаты фотографий</string>
+    <string name="cat_duplicates_desc">Идентичные по размеру и содержимому снимки в галерее.</string>
+    <string name="cat_residual">Остаточные файлы</string>
+    <string name="cat_residual_desc">Папки удаленных приложений, пустые директории и устаревшие .apk.</string>
+
+    <!-- Scanning & Results -->
+    <string name="status_ready">Готов к сканированию</string>
+    <string name="status_scanning">Идет глубокое сканирование каталогов...</string>
+    <string name="status_cleaning">Идет безопасное удаление файлов...</string>
+    <string name="scan_found">Найдено файлов для удаления на:</string>
+    <string name="toast_boosted">Оперативная память успешно очищена! Освобождено %s МБ.</string>
+    <string name="toast_cleaned">Очистка завершена! Свободно на диске: +%s МБ.</string>
+    <string name="empty_items_to_clean">Ненужных файлов не обнаружено. Память в идеальном состоянии!</string>
+
+    <!-- Autopilot / BG Mode -->
+    <string name="title_autopilot">Фоновый Автопилот</string>
+    <string name="desc_autopilot">Автоматическая фоновая оптимизация системы и очистка временных ресурсов без участия пользователя.</string>
+    <string name="toggle_auto_clean">Автоматическая очистка</string>
+    <string name="toggle_low_battery">Ультра-сбережение батареи</string>
+    <string name="toggle_low_battery_desc">Адаптация фоновой частоты сканирования под процент заряда.</string>
+    <string name="label_interval">Интервал оптимизации</string>
+    <string name="interval_1h">Каждый час</string>
+    <string name="interval_6h">Каждые 6 часов</string>
+    <string name="interval_12h">Каждые 12 часов</string>
+    <string name="interval_24h">Раз в сутки</string>
+    <string name="btn_save_settings">Сохранить параметры</string>
+    <string name="toast_settings_saved">Настройки Автопилота сохранены!</string>
+
+    <!-- Reports / History -->
+    <string name="title_reports">Регулярные отчеты</string>
+    <string name="desc_reports">История выполненных операций по освобождению ресурсов системы.</string>
+    <string name="empty_reports">История отчетов пуста. Запустите первую очистку!</string>
+    <string name="report_item_title">Запуск очистки %s</string>
+    <string name="report_freed_storage">Очищено диска: %s МБ</string>
+    <string name="report_freed_ram">Освобождено RAM: %s МБ</string>
+    <string name="report_battery_saved">Сбережение заряда: %s%%</string>
+    <string name="report_type_manual">Ручная чистка</string>
+    <string name="report_type_auto">Автопилот (Фон)</string>
+    <string name="btn_clear_history">Очистить историю отчетов</string>
+</resources>

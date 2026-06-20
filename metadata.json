@@ -1,0 +1,6 @@
+{
+  "name": "CleanOptimizer",
+  "description": "Мощный локальный чистильщик кэша приложений, поиска дубликатов фото, очистки остаточных файлов и автоматической фоновой оптимизации Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
