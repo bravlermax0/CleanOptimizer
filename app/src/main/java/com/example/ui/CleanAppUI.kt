@@ -260,7 +260,7 @@ fun CleanAppUI(viewModel: CleanerViewModel) {
                             ) {
                                 Icon(Icons.Filled.Payment, contentDescription = null, tint = TechMint, modifier = Modifier.size(18.dp))
                                 Text(
-                                    text = if (isRu) "Получатель платежа" else "Payment Recipient",
+                                    text = if (isRu) "Способ оплаты" else "Payment Method",
                                     fontSize = 13.sp,
                                     fontWeight = FontWeight.Bold,
                                     color = Color.White
@@ -268,8 +268,8 @@ fun CleanAppUI(viewModel: CleanerViewModel) {
                             }
                             Text(
                                 text = if (isRu) 
-                                    "Перевод будет зачислен на карту:\n4966 8046 0269 1809"
-                                    else "Transfer destination card account:\n4966 8046 0269 1809",
+                                    "Оплата подписки осуществляется через ваш аккаунт Google Pay."
+                                    else "The subscription is paid securely via your Google Pay account.",
                                 fontSize = 12.sp,
                                 color = SoftGrey,
                                 fontWeight = FontWeight.Medium
@@ -884,8 +884,8 @@ fun DashboardScreen(
                         Spacer(modifier = Modifier.height(6.dp))
                         Text(
                             text = if (isRu) 
-                                "• Ежедневная авто-очистка раз в день\n• Авто-ускорение RAM без вмешательства\n• Авто-охлаждение телефона в фоне\n• Прямой зачисление на карту 4966...1809 via Google Pay" 
-                                else "• Daily background auto-clean once a day\n• Zero-intervention auto RAM optimization\n• Automatic background CPU cooling\n• Direct payment via Google Pay to card **** 1809",
+                                "• Ежедневная авто-очистка раз в день\n• Авто-ускорение RAM без вмешательства\n• Авто-охлаждение телефона в фоне\n• Безопасная транзакция через Google Pay" 
+                                else "• Daily background auto-clean once a day\n• Zero-intervention auto RAM optimization\n• Automatic background CPU cooling\n• Secure payment transaction via Google Pay",
                             fontSize = 12.sp,
                             color = SoftGrey,
                             lineHeight = 18.sp
@@ -948,8 +948,8 @@ fun DashboardScreen(
                         Spacer(modifier = Modifier.height(8.dp))
                         Text(
                             text = if (isRu)
-                                "Оплата 20 ₴ успешно списана через Google Pay на карту 4966804602691809. Следующее авто-продление через месяц."
-                                else "Payment of 20 UAH processed successfully via Google Pay to card 4966804602691809. Auto-renews next month.",
+                                "Оплата 20 ₴ успешно произведена через Google Pay. Подписка активна, следующее авто-продление через месяц."
+                                else "Payment of 20 UAH processed successfully via Google Pay. Subscription is active and auto-renews next month.",
                             fontSize = 11.sp,
                             color = SoftGrey,
                             fontStyle = androidx.compose.ui.text.font.FontStyle.Italic
